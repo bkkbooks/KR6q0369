@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0369/v1
 canonical_location: https://kanripo.org/bkk/KR6q0369/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 為霖道霈禪師餐香錄
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0369_000.yaml, hash: 'sha256:bd8c73f7d79c51622d66c697b7a7ca50fd6a2cac27ef36bfcceb917fde2f6ba0'}
-  - {seq: 1, filename: KR6q0369_001.yaml, hash: 'sha256:f691bcd0b7291905d7b55d2bb9a7f8ef8841cdad39c4ebdcd8ba3b988ce5b9a4'}
-  - {seq: 2, filename: KR6q0369_002.yaml, hash: 'sha256:bb8445433be5137134cbc26ba0078c15c5dfe6fdc52607acec5937738fbfbc23'}
+  - {seq: 0, filename: KR6q0369_000.yaml, hash: 'sha256:af0fb310075f5cd1fad5f7dd9252c2a97cb8ae05074694a68e553a70d24e8506'}
+  - {seq: 1, filename: KR6q0369_001.yaml, hash: 'sha256:cebe4de4445b17256073ca42cc7279463c871488fdfac7aff6f22dc13a15f5ef'}
+  - {seq: 2, filename: KR6q0369_002.yaml, hash: 'sha256:5e799c274af4f1cbbf14ef15bf25e68c8471f31e3320a807da7c744f2fde47a7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0369_000.markers.yaml, hash: 'sha256:ffbc2b91aa0bfb7c5a38755e1e0597aaf0033482b76827632b4c7643a1631aec'}
-  - {seq: 1, role: markers, filename: assets/KR6q0369_001.markers.yaml, hash: 'sha256:df1e7654af72702eadbd231da8fc60a22c99eb43daa53382724a6e3d23beb027'}
-  - {seq: 2, role: markers, filename: assets/KR6q0369_002.markers.yaml, hash: 'sha256:e9fe3b026080d433c83048f6726240824e6eabef5a045410d90c7b4beacb4a0c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0369_000.markers.yaml, hash: 'sha256:9b1b8064b85f29c37127b8a8fdfc68ac8ce6d1814c0f26b63e6b2e70d6eb8101'}
+  - {seq: 1, role: markers, filename: assets/KR6q0369_001.markers.yaml, hash: 'sha256:17e6901351d8e5561a9f2269cf42122cdc3252717f08c8f521bdc5804e0b44d3'}
+  - {seq: 2, role: markers, filename: assets/KR6q0369_002.markers.yaml, hash: 'sha256:f8b86d92764812071ee1a04bdc7f9bd431f8c9ca6f333252ec9932ee3f2f8e4a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -2249,4 +2249,7 @@ table_of_contents:
   label: 執骨入塔
   type: mulu
   level: 1
-hash: sha256:a86f5272f60b1badbf92cd1d306531f047039d43eedb6175f171b2d558a6dcbd
+hash: sha256:a7c9d4ef8f31cc5e1cb52b7b6b3416396dc4a01a43596dfec454a7f0b9269cc1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
