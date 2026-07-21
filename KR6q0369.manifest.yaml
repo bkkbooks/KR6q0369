@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0369_000.yaml, hash: 'sha256:af0fb310075f5cd1fad5f7dd9252c2a97cb8ae05074694a68e553a70d24e8506'}
+  - {seq: 0, filename: KR6q0369_000.yaml, hash: 'sha256:5d6768b323b2b2296d6856bf7a45bbe88275cb05b964ec3e8bf1e779a690e89a'}
   - {seq: 1, filename: KR6q0369_001.yaml, hash: 'sha256:cebe4de4445b17256073ca42cc7279463c871488fdfac7aff6f22dc13a15f5ef'}
   - {seq: 2, filename: KR6q0369_002.yaml, hash: 'sha256:5e799c274af4f1cbbf14ef15bf25e68c8471f31e3320a807da7c744f2fde47a7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0369_000.markers.yaml, hash: 'sha256:9b1b8064b85f29c37127b8a8fdfc68ac8ce6d1814c0f26b63e6b2e70d6eb8101'}
+  - {seq: 0, role: markers, filename: assets/KR6q0369_000.markers.yaml, hash: 'sha256:b0466074c95ff9b4846f3fcabf5584d837a46d6c57dbef3e36aa357d2f3f4c4d'}
   - {seq: 1, role: markers, filename: assets/KR6q0369_001.markers.yaml, hash: 'sha256:17e6901351d8e5561a9f2269cf42122cdc3252717f08c8f521bdc5804e0b44d3'}
   - {seq: 2, role: markers, filename: assets/KR6q0369_002.markers.yaml, hash: 'sha256:f8b86d92764812071ee1a04bdc7f9bd431f8c9ca6f333252ec9932ee3f2f8e4a'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0369_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1439-A 自序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0369_X_000-mulu-2
     span:
-    - front
+    - body
     - 296
     - 296
   label: No. 1439-B 自序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0369_X_000-mulu-3
     span:
-    - front
+    - body
     - 438
     - 438
   label: 鼓山餐香錄目次
@@ -2249,7 +2249,7 @@ table_of_contents:
   label: 執骨入塔
   type: mulu
   level: 1
-hash: sha256:a7c9d4ef8f31cc5e1cb52b7b6b3416396dc4a01a43596dfec454a7f0b9269cc1
+hash: sha256:694c1b5cbba8f3d638a3df75f8734fc18562d49e7072a030f02c0d8bc065bccc
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

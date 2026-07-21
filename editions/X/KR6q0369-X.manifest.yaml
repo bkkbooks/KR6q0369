@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0369_000-X.yaml, hash: 'sha256:bd8c73f7d79c51622d66c697b7a7ca50fd6a2cac27ef36bfcceb917fde2f6ba0'}
+  - {seq: 0, filename: KR6q0369_000-X.yaml, hash: 'sha256:6bd44dfc73553d49beb1fea78396b1cac19204f4fce4ca4c48cc737fb8ab3e82'}
   - {seq: 1, filename: KR6q0369_001-X.yaml, hash: 'sha256:f691bcd0b7291905d7b55d2bb9a7f8ef8841cdad39c4ebdcd8ba3b988ce5b9a4'}
   - {seq: 2, filename: KR6q0369_002-X.yaml, hash: 'sha256:bb8445433be5137134cbc26ba0078c15c5dfe6fdc52607acec5937738fbfbc23'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0369_000-X.markers.yaml, hash: 'sha256:81c0b3e12f857e7334a1cc7bc135822e216cb9b8f50d83eac3386a048d979d56'}
+  - {seq: 0, role: markers, filename: assets/KR6q0369_000-X.markers.yaml, hash: 'sha256:9a6f3e9964688ea58b80f1497e375b73abf8f941d3e83ae747c2fc066ea72928'}
   - {seq: 1, role: markers, filename: assets/KR6q0369_001-X.markers.yaml, hash: 'sha256:ef5894e0b6ae8d81113b83c65f80b52bcace8dd3b399adcfe3a1e7708f4e590b'}
   - {seq: 2, role: markers, filename: assets/KR6q0369_002-X.markers.yaml, hash: 'sha256:2eda59a9e2470fa73a764b79900bae7f6ad251423053b5acadcb42ee3ca88902'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0369_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1439-A 自序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0369_X_000-mulu-2
     span:
-    - front
+    - body
     - 296
     - 296
   label: No. 1439-B 自序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0369_X_000-mulu-3
     span:
-    - front
+    - body
     - 438
     - 438
   label: 鼓山餐香錄目次
@@ -2247,4 +2247,4 @@ table_of_contents:
   label: 執骨入塔
   type: mulu
   level: 1
-hash: sha256:8f2029d283862e031c5897352bba0e38a8a3d07a94febb341f5ebc54bd1ae3ed
+hash: sha256:576f497022bddef1adb622f0a1b3a7160416c82fdf60416c69d1fb348742a376
